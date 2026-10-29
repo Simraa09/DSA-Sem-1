@@ -1,4 +1,20 @@
-# CPU Process Scheduling Using Priority Queue
+# Q. 1 CPU Process Scheduling Using Priority Queue
+# An operating system manages multiple processes waiting for CPU execution. Each process is assigned a priority. The CPU executes the process with the highest priority first.
+# Develop a Python program to implement a Priority Queue for CPU Process Scheduling.
+
+# Priority Levels
+    # • Priority 1 – System Process (Highest Priority)
+    # • Priority 2 – Interactive Process
+    # • Priority 3 – Background Process
+    # • Priority 4 – Low-Priority Process
+
+# Implement the following functions:
+    # 1. Add Process: Insert a process with Process ID, Process Name and Priority (enqueue)
+    # 2. Execute Process: Remove the process with the highest priority (dequeue)
+    # 3. View Next Process: Display the next process to be executed (display_next)
+    # 4. Display Processes: Display all pending processes in priority order (display_all)
+    # 5. Count Processes: Display the total number of pending processes (count)
+
 
 class PriorityQueue:
     def __init__(self):
@@ -48,7 +64,6 @@ class PriorityQueue:
     # Count Pending Processes
     def count(self):
         print("Total Processes:", len(self.queue))
-
 
 # Create Priority Queue object
 pq = PriorityQueue()
