@@ -40,3 +40,5 @@ for i in range(n):
 print("Original Array:", arr)
 quick_sort(arr, 0, n - 1)
 print("Sorted Array:", arr)
+print("Number of Partitions:", partitions)
+print("Number of Swaps:", swaps) 
